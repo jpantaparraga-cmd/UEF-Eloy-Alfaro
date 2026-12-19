@@ -336,6 +336,28 @@ main,.section{background:transparent}
   .institution-page .institution-campus-frame figcaption{font-size:.82rem;padding:10px 8px 4px}
 }
 
-/* Etiqueta discreta para identificar el bloque del proyecto */
-.project-eyebrow{font-size:.62rem;letter-spacing:1.35px;gap:7px;margin-bottom:5px}
-.project-eyebrow:before{width:18px;height:2px}
+/* Proyecto desplegable: la línea amarilla abre y cierra su contenido */
+.project-disclosure>summary{
+  display:flex;align-items:center;gap:12px;width:max-content;max-width:100%;
+  cursor:pointer;list-style:none;color:#f0c968;
+  font-size:.74rem;font-weight:900;letter-spacing:1.7px;text-transform:uppercase;
+  user-select:none;outline-offset:7px
+}
+.project-disclosure>summary::-webkit-details-marker{display:none}
+.project-disclosure>summary:before{
+  content:"";display:block;width:30px;height:3px;flex:0 0 30px;
+  background:#f0c968;border-radius:3px;transition:width .25s ease
+}
+.project-label{line-height:1.4}
+.project-chevron{
+  width:9px;height:9px;border-right:2px solid #f0c968;border-bottom:2px solid #f0c968;
+  transform:rotate(45deg) translateY(-2px);transition:transform .28s ease;margin-left:3px
+}
+.project-disclosure>summary:hover:before{width:38px}
+.project-disclosure>summary:hover{color:#ffe09a}
+.project-disclosure[open] .project-chevron{transform:rotate(225deg) translateY(-1px)}
+.project-content{padding-top:28px;animation:projectReveal .32s ease-out}
+.project-content h2{margin-top:0}
+@keyframes projectReveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.project-disclosure>summary:focus-visible{outline:2px solid #f0c968;border-radius:4px}
+@media(prefers-reduced-motion:reduce){.project-chevron,.project-disclosure>summary:before{transition:none}.project-content{animation:none}}
