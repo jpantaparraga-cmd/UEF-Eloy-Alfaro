@@ -433,3 +433,5 @@ main,.section{background:transparent}
 .btn-gold:hover{background:#f0ca68;color:#243e2e;transform:translateY(-2px)}
 @media(max-width:991px){.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-card-featured{grid-column:span 2}}
 @media(max-width:700px){.news-intro{display:block}.news-search-wrap{margin-top:20px}.news-grid{grid-template-columns:1fr}.news-card-featured{grid-column:auto}.news-card-featured .news-image-wrap,.news-image-wrap{height:210px}.notice-welcome{grid-template-columns:1fr;padding:24px}.notice-item{grid-template-columns:1fr;padding:22px}.notice-help{display:block;padding:24px}.notice-help .btn-gold{display:inline-block;margin-top:20px}}
+
+.news-card[hidden]{display:none!important}
