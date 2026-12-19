@@ -335,3 +335,7 @@ main,.section{background:transparent}
   .institution-page .institution-campus-frame img{border-radius:13px}
   .institution-page .institution-campus-frame figcaption{font-size:.82rem;padding:10px 8px 4px}
 }
+
+/* Etiqueta discreta para identificar el bloque del proyecto */
+.project-eyebrow{font-size:.62rem;letter-spacing:1.35px;gap:7px;margin-bottom:5px}
+.project-eyebrow:before{width:18px;height:2px}
