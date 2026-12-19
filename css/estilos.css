@@ -139,32 +139,159 @@ main,.section{background:transparent}
 }
 
 
-/* Identidad visual especial para la página Institución */
-.institution-page{background:linear-gradient(180deg,#e6f0e6 0%,#f4f8f2 42%,#e5efe5 100%)}
-.institution-page .institution-hero{position:relative;isolation:isolate;overflow:hidden;padding:78px 0!important;color:#fff;background:radial-gradient(circle at 82% 20%,rgba(215,168,60,.22),transparent 23%),linear-gradient(125deg,#123526 0%,#24583d 58%,#397b53 100%)!important}
-.institution-page .institution-hero:before,.institution-page .institution-hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.13);border-radius:50%;pointer-events:none}
-.institution-page .institution-hero:before{width:330px;height:330px;left:-130px;top:-210px;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.02)}
-.institution-page .institution-hero:after{width:390px;height:390px;right:-130px;bottom:-280px;box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 76px rgba(255,255,255,.02)}
-.institution-page .institution-hero .container{position:relative;z-index:1}
-.institution-page .institution-hero h1{color:#fff;letter-spacing:-.035em;text-shadow:0 3px 18px rgba(0,0,0,.14)}
-.institution-page .institution-hero .lead{color:#e1eee3;max-width:760px;margin-inline:auto}
-.institution-page .institution-overview,.institution-page .institution-technology,.institution-page .institution-location{background:linear-gradient(135deg,rgba(220,235,220,.96),rgba(241,247,239,.96))}
-.institution-page .institution-history,.institution-page .institution-levels,.institution-page .institution-features{background:linear-gradient(135deg,#eaf3e9,#dcebdd)!important}
-.institution-page .institution-mission{background:linear-gradient(125deg,#153b2b,#286344);color:#fff}
-.institution-page .institution-mission h2{color:#f2ce75}
-.institution-page .institution-mission p{color:#e3eee5}
-.institution-page .institution-page-title,.institution-page h2{color:var(--dark)}
-.institution-page .institution-mission h2{color:#f2ce75}
-.institution-page .institution-overview .card,.institution-page .institution-levels .card,.institution-page .institution-technology .card,.institution-page .institution-features .card{border:1px solid #c9ddca;border-top:4px solid #4f8b5c;background:linear-gradient(145deg,#fff,#f2f8f1);border-radius:20px;box-shadow:0 14px 32px rgba(21,59,43,.09);transition:transform .28s ease,box-shadow .28s ease}
-.institution-page .institution-overview .card:hover,.institution-page .institution-levels .card:hover,.institution-page .institution-technology .card:hover,.institution-page .institution-features .card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(21,59,43,.14)}
-.institution-page .institution-overview .list-group-item{background:rgba(255,255,255,.76);color:#344b3b}
-.institution-page .institution-overview .list-group-item strong{color:#24583d}
-.institution-page .institution-history .container,.institution-page .institution-overview .container,.institution-page .institution-technology .container,.institution-page .institution-location .container{position:relative}
-.institution-page .institution-history .col-lg-10{background:rgba(255,255,255,.72);border:1px solid #d2e2d1;border-radius:24px;padding:38px 42px;box-shadow:0 14px 34px rgba(21,59,43,.07)}
-.institution-page .institution-location .text-center{padding:38px 24px;border:1px solid #c9ddca;border-radius:24px;background:linear-gradient(135deg,#fff,#eaf3e9);box-shadow:0 14px 34px rgba(21,59,43,.08)}
-.institution-page .institution-location h2{color:#24583d}
-.institution-page .institution-page .badge,.institution-page .badge.bg-dark{background:#24583d!important}
-.institution-page .institution-levels h2,.institution-page .institution-features h2{color:#153b2b}
-.institution-page .institution-levels .card h3,.institution-page .institution-features .card h3{color:#24583d}
-.institution-page .institution-technology .badge{background:#24583d!important}
-@media(max-width:767px){.institution-page .institution-hero{padding:58px 0!important}.institution-page .institution-history .col-lg-10{padding:25px 21px}}
+
+/* Página Institución: composición, jerarquía y contraste */
+.institution-page{
+  background:#edf4ed;
+  color:#294234;
+}
+.institution-page section{
+  padding-block:clamp(3.5rem,6vw,5.5rem)!important;
+}
+.institution-page .institution-hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding:clamp(4.5rem,8vw,6.5rem) 0!important;
+  color:#fff;
+  background:linear-gradient(120deg,#123727 0%,#24583d 56%,#397b53 100%)!important;
+}
+.institution-page .institution-hero:before,
+.institution-page .institution-hero:after{
+  content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.13);
+  border-radius:50%;pointer-events:none
+}
+.institution-page .institution-hero:before{
+  width:360px;height:360px;left:-170px;top:-240px;
+  box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 78px rgba(255,255,255,.02)
+}
+.institution-page .institution-hero:after{
+  width:420px;height:420px;right:-170px;bottom:-300px;
+  box-shadow:0 0 0 42px rgba(255,255,255,.025),0 0 0 86px rgba(255,255,255,.02)
+}
+.institution-page .institution-hero .container{position:relative;z-index:1;max-width:900px}
+.institution-page .institution-hero h1{
+  color:#fff;font-size:clamp(2.1rem,4.5vw,3.5rem);line-height:1.12;
+  letter-spacing:-.035em;text-shadow:0 3px 18px rgba(0,0,0,.14)
+}
+.institution-page .institution-hero .lead{color:#e5f0e6;max-width:700px;margin-inline:auto;line-height:1.8}
+
+/* Alternancia de fondos para que cada bloque se distinga */
+.institution-page .institution-overview{background:#f4f8f2}
+.institution-page .institution-history{background:linear-gradient(135deg,#e3eee3,#edf4ed)}
+.institution-page .institution-mission{background:#dceadd}
+.institution-page .institution-levels{background:#f4f8f2}
+.institution-page .institution-technology{background:linear-gradient(135deg,#e3eee3,#edf4ed)}
+.institution-page .institution-features{background:#f4f8f2}
+.institution-page .institution-location{background:linear-gradient(135deg,#e3eee3,#edf4ed)}
+
+/* Tipografía y anchos */
+.institution-page section h2{
+  color:#173d2b;font-weight:850;letter-spacing:-.025em;
+  line-height:1.2;margin-bottom:1.35rem
+}
+.institution-page section h3{color:#214d35;line-height:1.3}
+.institution-page section p{color:#4b6252;line-height:1.85}
+.institution-page .institution-overview .row,
+.institution-page .institution-technology .row{--bs-gutter-x:clamp(1.5rem,4vw,3.5rem);--bs-gutter-y:2rem}
+.institution-page .institution-overview .col-lg-6:first-child,
+.institution-page .institution-technology .col-lg-6:first-child{max-width:590px}
+.institution-page .institution-overview .col-lg-6:first-child p,
+.institution-page .institution-technology .col-lg-6:first-child p{max-width:58ch}
+
+/* Paneles de información: separación real, bordes discretos */
+.institution-page .card{
+  height:100%;border:1px solid #d2e1d2;border-radius:22px;
+  background:#fff;overflow:hidden;
+  box-shadow:0 12px 32px rgba(25,66,42,.07);
+}
+.institution-page .institution-overview .card{
+  border-top:4px solid #4d8960;
+}
+.institution-page .institution-overview .card-body{padding:clamp(1.4rem,3vw,2rem)}
+.institution-page .institution-overview .list-group-item{
+  padding:13px 8px;background:transparent;border-color:#e5eee5;
+  color:#465d4b;line-height:1.55
+}
+.institution-page .institution-overview .list-group-item strong{color:#205238}
+
+/* Historia dentro de un panel centrado y con aire */
+.institution-page .institution-history-panel{
+  padding:clamp(1.6rem,4vw,3rem);
+  border:1px solid #d1e1d1;border-radius:24px;
+  background:rgba(255,255,255,.82);
+  box-shadow:0 14px 34px rgba(25,66,42,.06)
+}
+.institution-page .institution-history-panel h2{margin-bottom:1.6rem!important}
+.institution-page .institution-history-panel p{max-width:78ch;margin:0 auto 1rem}
+.institution-page .institution-history-panel p:last-child{margin-bottom:0}
+
+/* Misión: panel oscuro propio sobre fondo claro */
+.institution-page .institution-mission-card{
+  background:linear-gradient(135deg,#173e2c,#286344);
+  border:0;border-radius:26px;
+  box-shadow:0 20px 46px rgba(20,60,39,.16)
+}
+.institution-page .institution-mission-card .card-body{padding:clamp(1.8rem,4vw,3.2rem)!important}
+.institution-page .institution-mission-card h2{color:#f1cf7a!important}
+.institution-page .institution-mission-card p{color:#e7f0e8!important;max-width:78ch}
+
+/* Niveles y características: tarjetas independientes y uniformes */
+.institution-page .institution-levels .row,
+.institution-page .institution-features .row{--bs-gutter-x:1.35rem;--bs-gutter-y:1.35rem}
+.institution-page .institution-levels .card,
+.institution-page .institution-features .card{
+  border-top:4px solid #4d8960;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease
+}
+.institution-page .institution-levels .card:hover,
+.institution-page .institution-features .card:hover{
+  transform:translateY(-5px);border-color:#a9c9ad;
+  box-shadow:0 19px 38px rgba(25,66,42,.12)
+}
+.institution-page .institution-levels .card-body,
+.institution-page .institution-features .card-body{padding:1.7rem}
+.institution-page .institution-levels h3,
+.institution-page .institution-features h3{margin-bottom:.85rem}
+.institution-page .institution-levels p,
+.institution-page .institution-features p{margin-bottom:0}
+
+/* Área tecnológica: dos columnas con distancia y tarjeta bien contrastada */
+.institution-page .institution-technology .row{align-items:center}
+.institution-page .institution-tech-card{
+  border:1px solid #cbdccb;border-top:5px solid #4d8960;
+  border-radius:24px;background:linear-gradient(145deg,#fff,#f8fbf7);
+  box-shadow:0 18px 42px rgba(25,66,42,.10)
+}
+.institution-page .institution-tech-card .card-body{padding:clamp(1.6rem,3vw,2.5rem)!important}
+.institution-page .institution-tech-card h3{color:#173d2b;margin-bottom:1rem}
+.institution-page .institution-tech-card p{color:#526757}
+.institution-page .institution-tech-card .badge{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:36px;padding:8px 14px!important;margin:3px 5px 3px 0;
+  border:1px solid #34734f;border-radius:999px;
+  background:#24583d!important;color:#fff!important;
+  font-size:.82rem;font-weight:750;letter-spacing:.01em;
+  line-height:1.2;white-space:nowrap
+}
+
+/* Ubicación */
+.institution-page .institution-location .text-center{
+  max-width:760px;margin:0 auto;padding:clamp(1.8rem,4vw,3rem);
+  border:1px solid #cbdccb;border-radius:24px;
+  background:rgba(255,255,255,.85);
+  box-shadow:0 14px 34px rgba(25,66,42,.07)
+}
+.institution-page .institution-location h2{color:#205238}
+.institution-page .institution-location p{margin-bottom:.35rem}
+.institution-page .institution-location p:last-child{color:#718274}
+
+/* Evita que las tarjetas se peguen o se desborden en pantallas pequeñas */
+@media(max-width:767px){
+  .institution-page section{padding-block:3.25rem!important}
+  .institution-page .institution-history-panel{padding:1.5rem;border-radius:19px}
+  .institution-page .institution-tech-card .card-body{padding:1.5rem!important}
+  .institution-page .institution-overview .row,
+  .institution-page .institution-technology .row{--bs-gutter-y:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .institution-page .card{transition:none!important}
+}
