@@ -137,3 +137,34 @@ main,.section{background:transparent}
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Identidad visual especial para la página Institución */
+.institution-page{background:linear-gradient(180deg,#e6f0e6 0%,#f4f8f2 42%,#e5efe5 100%)}
+.institution-page .institution-hero{position:relative;isolation:isolate;overflow:hidden;padding:78px 0!important;color:#fff;background:radial-gradient(circle at 82% 20%,rgba(215,168,60,.22),transparent 23%),linear-gradient(125deg,#123526 0%,#24583d 58%,#397b53 100%)!important}
+.institution-page .institution-hero:before,.institution-page .institution-hero:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(255,255,255,.13);border-radius:50%;pointer-events:none}
+.institution-page .institution-hero:before{width:330px;height:330px;left:-130px;top:-210px;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.02)}
+.institution-page .institution-hero:after{width:390px;height:390px;right:-130px;bottom:-280px;box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 76px rgba(255,255,255,.02)}
+.institution-page .institution-hero .container{position:relative;z-index:1}
+.institution-page .institution-hero h1{color:#fff;letter-spacing:-.035em;text-shadow:0 3px 18px rgba(0,0,0,.14)}
+.institution-page .institution-hero .lead{color:#e1eee3;max-width:760px;margin-inline:auto}
+.institution-page .institution-overview,.institution-page .institution-technology,.institution-page .institution-location{background:linear-gradient(135deg,rgba(220,235,220,.96),rgba(241,247,239,.96))}
+.institution-page .institution-history,.institution-page .institution-levels,.institution-page .institution-features{background:linear-gradient(135deg,#eaf3e9,#dcebdd)!important}
+.institution-page .institution-mission{background:linear-gradient(125deg,#153b2b,#286344);color:#fff}
+.institution-page .institution-mission h2{color:#f2ce75}
+.institution-page .institution-mission p{color:#e3eee5}
+.institution-page .institution-page-title,.institution-page h2{color:var(--dark)}
+.institution-page .institution-mission h2{color:#f2ce75}
+.institution-page .institution-overview .card,.institution-page .institution-levels .card,.institution-page .institution-technology .card,.institution-page .institution-features .card{border:1px solid #c9ddca;border-top:4px solid #4f8b5c;background:linear-gradient(145deg,#fff,#f2f8f1);border-radius:20px;box-shadow:0 14px 32px rgba(21,59,43,.09);transition:transform .28s ease,box-shadow .28s ease}
+.institution-page .institution-overview .card:hover,.institution-page .institution-levels .card:hover,.institution-page .institution-technology .card:hover,.institution-page .institution-features .card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(21,59,43,.14)}
+.institution-page .institution-overview .list-group-item{background:rgba(255,255,255,.76);color:#344b3b}
+.institution-page .institution-overview .list-group-item strong{color:#24583d}
+.institution-page .institution-history .container,.institution-page .institution-overview .container,.institution-page .institution-technology .container,.institution-page .institution-location .container{position:relative}
+.institution-page .institution-history .col-lg-10{background:rgba(255,255,255,.72);border:1px solid #d2e2d1;border-radius:24px;padding:38px 42px;box-shadow:0 14px 34px rgba(21,59,43,.07)}
+.institution-page .institution-location .text-center{padding:38px 24px;border:1px solid #c9ddca;border-radius:24px;background:linear-gradient(135deg,#fff,#eaf3e9);box-shadow:0 14px 34px rgba(21,59,43,.08)}
+.institution-page .institution-location h2{color:#24583d}
+.institution-page .institution-page .badge,.institution-page .badge.bg-dark{background:#24583d!important}
+.institution-page .institution-levels h2,.institution-page .institution-features h2{color:#153b2b}
+.institution-page .institution-levels .card h3,.institution-page .institution-features .card h3{color:#24583d}
+.institution-page .institution-technology .badge{background:#24583d!important}
+@media(max-width:767px){.institution-page .institution-hero{padding:58px 0!important}.institution-page .institution-history .col-lg-10{padding:25px 21px}}
