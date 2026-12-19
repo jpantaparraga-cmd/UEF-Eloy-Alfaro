@@ -361,3 +361,9 @@ main,.section{background:transparent}
 @keyframes projectReveal{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
 .project-disclosure>summary:focus-visible{outline:2px solid #f0c968;border-radius:4px}
 @media(prefers-reduced-motion:reduce){.project-chevron,.project-disclosure>summary:before{transition:none}.project-content{animation:none}}
+
+/* Acercar la pestaña Proyecto al borde superior del panel */
+.feature-project{padding-top:27px}
+.feature-project .project-disclosure>summary{margin:0;position:relative;z-index:2}
+.feature-project .project-content{padding-top:22px;position:relative;z-index:1}
+@media(max-width:767.98px){.feature-project{padding:26px 24px 32px}}
