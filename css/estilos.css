@@ -295,3 +295,43 @@ main,.section{background:transparent}
 @media(prefers-reduced-motion:reduce){
   .institution-page .card{transition:none!important}
 }
+
+
+/* Fotografía real de la fachada institucional */
+.institution-page .institution-campus{
+  padding:42px 0 18px;
+  background:linear-gradient(180deg,#e6f0e6 0%,#edf4eb 100%);
+}
+.institution-page .institution-campus-frame{
+  margin:0 auto;
+  max-width:1120px;
+  padding:9px;
+  overflow:hidden;
+  border:1px solid rgba(36,88,61,.16);
+  border-radius:26px;
+  background:#fff;
+  box-shadow:0 20px 48px rgba(21,59,43,.14);
+}
+.institution-page .institution-campus-frame img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:490px;
+  object-fit:cover;
+  object-position:center 53%;
+  border-radius:19px;
+}
+.institution-page .institution-campus-frame figcaption{
+  padding:13px 16px 5px;
+  color:#48634f;
+  text-align:center;
+  font-size:.92rem;
+  font-weight:700;
+  letter-spacing:.01em;
+}
+@media(max-width:767px){
+  .institution-page .institution-campus{padding:25px 0 8px}
+  .institution-page .institution-campus-frame{padding:6px;border-radius:19px}
+  .institution-page .institution-campus-frame img{border-radius:13px}
+  .institution-page .institution-campus-frame figcaption{font-size:.82rem;padding:10px 8px 4px}
+}
