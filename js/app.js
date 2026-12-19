@@ -38,4 +38,43 @@ document.addEventListener("DOMContentLoaded", function () {
       form.reset();
     });
   }
+
+  // Búsqueda y filtros de la página de noticias
+  const newsGrid = document.getElementById("newsGrid");
+  if (newsGrid) {
+    const cards = Array.from(newsGrid.querySelectorAll(".news-card"));
+    const search = document.getElementById("newsSearch");
+    const filters = Array.from(document.querySelectorAll(".news-filter"));
+    let activeFilter = "all";
+    function filterNews() {
+      const term = (search ? search.value : "").trim().toLocaleLowerCase("es");
+      let visible = 0;
+      cards.forEach(function (card) {
+        const categoryMatch = activeFilter === "all" || card.dataset.category === activeFilter;
+        const text = (card.dataset.search + " " + card.textContent).toLocaleLowerCase("es");
+        const searchMatch = !term || text.includes(term);
+        const show = categoryMatch && searchMatch;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      const empty = document.getElementById("newsEmpty");
+      if (empty) empty.hidden = visible !== 0;
+    }
+    filters.forEach(function (button) {
+      button.addEventListener("click", function () {
+        activeFilter = button.dataset.filter;
+        filters.forEach(function (item) {
+          const selected = item === button;
+          item.classList.toggle("active", selected);
+          item.setAttribute("aria-pressed", String(selected));
+        });
+        filterNews();
+      });
+    });
+    if (search) search.addEventListener("input", filterNews);
+    filters.forEach(function (item) {
+      item.setAttribute("aria-pressed", String(item.classList.contains("active")));
+    });
+  }
+
 });
