@@ -1,621 +1,142 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Institución | U.E.F. Eloy Alfaro</title>
-
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="lib/bootstrap-local.css">
-
-    <!-- Estilos propios -->
-    <link rel="stylesheet" href="css/estilos.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce la identidad, propósito, historia y valores de la Unidad Educativa Fiscal Eloy Alfaro de Bahía de Caráquez.">
+  <title>La institución | U.E.F. Eloy Alfaro</title>
+  <link rel="stylesheet" href="lib/bootstrap-local.css">
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
+<body class="institution-page institution-v2" id="top">
+  <nav class="navbar sticky-top"><div class="container">
+    <a class="navbar-brand" href="index.html"><img src="img/logo.jpg" alt="Escudo oficial de la Unidad Educativa Fiscal Eloy Alfaro"><span><span class="brand-small">Unidad Educativa Fiscal</span><span class="brand-main">Eloy Alfaro</span></span></a>
+    <button class="navbar-toggler" type="button" aria-label="Abrir menú" aria-expanded="false"><span class="navbar-toggler-icon"></span></button>
+    <div class="navbar-collapse"><ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+      <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+      <li class="nav-item"><a class="nav-link" href="avisos.html">Avisos</a></li>
+      <li class="nav-item"><a class="nav-link" href="eventos.html">Eventos</a></li>
+      <li class="nav-item"><a class="nav-link active" aria-current="page" href="institucion.html">Institución</a></li>
+      <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+    </ul></div>
+  </div></nav>
 
-<body class="institution-page" id="top">
-
-    <!-- MENÚ DE NAVEGACIÓN -->
-    <nav class="navbar sticky-top"><div class="container">
-<a class="navbar-brand" href="index.html"><img src="img/logo.jpg" alt="Escudo oficial de la Unidad Educativa Fiscal Eloy Alfaro"><span><span class="brand-small">Unidad Educativa Fiscal</span><span class="brand-main">Eloy Alfaro</span></span></a>
-<button class="navbar-toggler" type="button" aria-label="Abrir menú" aria-expanded="false"><span class="navbar-toggler-icon"></span></button>
-<div class="navbar-collapse"><ul class="navbar-nav ms-auto">
-<li class="nav-item"><a class="nav-link " href="index.html">Inicio</a></li>
-<li class="nav-item"><a class="nav-link " href="noticias.html">Noticias</a></li>
-<li class="nav-item"><a class="nav-link " href="avisos.html">Avisos</a></li>
-<li class="nav-item"><a class="nav-link " href="eventos.html">Eventos</a></li>
-<li class="nav-item"><a class="nav-link active" aria-current="page" href="institucion.html">Institución</a></li>
-<li class="nav-item"><a class="nav-link " href="contacto.html">Contacto</a></li>
-</ul></div></div></nav>
-
-
-    <!-- ENCABEZADO -->
-    <header class="py-5 institution-hero">
-        <div class="container text-center">
-
-            <h1 class="display-5 fw-bold">
-                Unidad Educativa Fiscal “Eloy Alfaro”
-            </h1>
-
-            <p class="lead mt-3">
-                Información institucional de la comunidad educativa de
-                Bahía de Caráquez.
-            </p>
-
+  <header class="iv-hero">
+    <div class="container iv-hero-grid">
+      <div class="iv-hero-copy">
+        <span class="iv-eyebrow">Identidad institucional</span>
+        <h1>Una historia que <em>inspira futuro.</em></h1>
+        <p>Más de un siglo acompañando a generaciones de Bahía de Caráquez y la zona norte de Manabí.</p>
+        <div class="iv-hero-actions">
+          <a class="iv-button iv-button-gold" href="#proposito">Conoce nuestro propósito <span>↓</span></a>
+          <a class="iv-text-link" href="#historia">Recorre nuestra historia</a>
         </div>
-    </header>
+        <div class="iv-quickfacts"><span>AMIE 13H03404</span><span>Bahía de Caráquez</span><span>Educación fiscal</span></div>
+      </div>
+      <figure class="iv-hero-photo">
+        <img src="img/fachada-institucion.webp" alt="Fachada de la Unidad Educativa Fiscal Eloy Alfaro" fetchpriority="high">
+        <figcaption><span>La institución hoy</span><strong>Unidad Educativa Fiscal Eloy Alfaro</strong></figcaption>
+      </figure>
+    </div>
+  </header>
 
+  <nav class="iv-anchorbar" aria-label="Navegación de la página">
+    <div class="container"><a href="#quienes-somos">Quiénes somos</a><a href="#proposito">Propósito misional</a><a href="#principios">Principios</a><a href="#valores">Valores</a><a href="#historia">Reseña histórica</a></div>
+  </nav>
 
-    <!-- FOTOGRAFÍA DE LA FACHADA INSTITUCIONAL -->
-    <section class="institution-campus" aria-label="Fachada de la institución">
-        <div class="container">
-            <figure class="institution-campus-frame">
-                <img src="img/fachada-institucion.webp"
-                     alt="Entrada principal de la Unidad Educativa Fiscal Eloy Alfaro en Bahía de Caráquez"
-                     loading="lazy" decoding="async">
-                <figcaption>Entrada principal de la Unidad Educativa Fiscal “Eloy Alfaro”</figcaption>
-            </figure>
+  <main>
+    <section class="iv-section iv-about" id="quienes-somos">
+      <div class="container iv-about-grid">
+        <div>
+          <span class="iv-kicker">01 · Quiénes somos</span>
+          <h2>Somos una comunidad <em>que educa y transforma.</em></h2>
+          <p>Somos la Unidad Educativa Fiscal Eloy Alfaro, una comunidad de Bahía de Caráquez que acompaña a sus estudiantes desde Inicial hasta Bachillerato. Promovemos una formación integral, inclusiva y conectada con nuestra historia y entorno.</p>
+          <p>Con el compromiso de estudiantes, familias, docentes y autoridades, creamos oportunidades para aprender, convivir y aportar al desarrollo de nuestra comunidad.</p>
+          <small class="iv-source-note">Síntesis elaborada a partir del Plan Educativo Institucional 2023–2027.</small>
         </div>
+        <aside class="iv-facts">
+          <div><span>Identificación</span><strong>Unidad Educativa Fiscal Eloy Alfaro</strong></div>
+          <div><span>Código AMIE</span><strong>13H03404</strong></div>
+          <div><span>Ubicación</span><strong>Calle Salinas y Checa, Bahía de Caráquez</strong></div>
+          <div><span>Sostenimiento</span><strong>Fiscal · presencial</strong></div>
+          <div><span>Oferta educativa</span><strong>Inicial · EGB · Bachillerato</strong></div>
+        </aside>
+      </div>
     </section>
 
-    <!-- INFORMACIÓN GENERAL -->
-    <section class="py-5 institution-overview">
-        <div class="container">
-
-            <div class="row align-items-center g-4">
-
-                <div class="col-lg-6">
-
-                    <h2 class="fw-bold mb-3">
-                        ¿Quiénes somos?
-                    </h2>
-
-                    <p>
-                        La Unidad Educativa Fiscal “Eloy Alfaro” es una
-                        institución educativa ubicada en Bahía de Caráquez,
-                        cantón Sucre, provincia de Manabí. Forma parte del
-                        sistema educativo fiscal ecuatoriano y atiende a
-                        estudiantes de diferentes niveles de formación.
-                    </p>
-
-                    <p>
-                        La institución ofrece educación Inicial, Educación
-                        General Básica y Bachillerato, desarrollando sus
-                        actividades de manera presencial en jornadas
-                        matutina y vespertina.
-                    </p>
-
-                </div>
-
-                <div class="col-lg-6">
-
-                    <div class="card shadow-sm h-100">
-
-                        <div class="card-body">
-
-                            <h3 class="h4 fw-bold mb-4">
-                                Datos de la institución
-                            </h3>
-
-                            <ul class="list-group list-group-flush">
-
-                                <li class="list-group-item">
-                                    <strong>Nombre:</strong>
-                                    Unidad Educativa Fiscal “Eloy Alfaro”
-                                </li>
-
-                                <li class="list-group-item">
-                                    <strong>Código AMIE:</strong>
-                                    13H03404
-                                </li>
-
-                                <li class="list-group-item">
-                                    <strong>Provincia:</strong>
-                                    Manabí
-                                </li>
-
-                                <li class="list-group-item">
-                                    <strong>Cantón:</strong>
-                                    Sucre
-                                </li>
-
-                                <li class="list-group-item">
-                                    <strong>Parroquia:</strong>
-                                    Bahía de Caráquez
-                                </li>
-
-                                <li class="list-group-item">
-                                    <strong>Zona:</strong>
-                                    Zona 4
-                                </li>
-
-                                <li class="list-group-item">
-                                    <strong>Sostenimiento:</strong>
-                                    Fiscal
-                                </li>
-
-                                <li class="list-group-item">
-                                    <strong>Modalidad:</strong>
-                                    Presencial
-                                </li>
-
-                            </ul>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+    <section class="iv-purpose" id="proposito">
+      <div class="container iv-purpose-grid">
+        <div class="iv-purpose-copy">
+          <span class="iv-kicker iv-kicker-light">Nuestro horizonte</span>
+          <h2>Propósito <em>misional.</em></h2>
+          <p>Brindar una educación de calidad y calidez en todos los niveles, basada en principios democráticos, derechos humanos y valores. Promovemos la formación moral, humanística, cívica, histórica y científica, para que cada estudiante desarrolle competencias y se prepare para aportar a su comunidad.</p>
+          <p>Este propósito se fortalece con docentes y directivos comprometidos, experiencias de aprendizaje y espacios que favorecen el crecimiento integral.</p>
+          <small>Síntesis fiel del Propósito Misional descrito en el PEI institucional.</small>
         </div>
+        <figure class="iv-purpose-photo"><img src="img/alfaro-conecta.webp" alt="Imagen de la comunidad educativa Eloy Alfaro" loading="lazy"><figcaption>Una comunidad que aprende, participa y crece.</figcaption></figure>
+      </div>
     </section>
 
-
-    <!-- HISTORIA -->
-    <section class="py-5 institution-history">
-
-        <div class="container">
-
-            <div class="row justify-content-center">
-
-                <div class="col-lg-10 institution-history-panel">
-
-                    <h2 class="fw-bold text-center mb-4">
-                        Historia de la institución
-                    </h2>
-
-                    <p>
-                        La historia de la institución está relacionada con
-                        el desarrollo educativo de Bahía de Caráquez. Sus
-                        antecedentes se remontan al año 1887, cuando se
-                        estableció el Liceo Mercantil. Con el paso de los
-                        años, el establecimiento atravesó diferentes etapas
-                        y denominaciones relacionadas con la educación de
-                        la ciudad.
-                    </p>
-
-                    <p>
-                        En 1911, el establecimiento fue elevado a la
-                        categoría de Colegio Nacional de segunda enseñanza.
-                        Posteriormente tuvo diferentes modificaciones en su
-                        organización educativa y en los niveles que ofrecía.
-                    </p>
-
-                    <p>
-                        En 1937 se produjo un cambio importante en su
-                        trayectoria. El Ministerio de Educación Pública
-                        restableció el colegio como institución secundaria
-                        con la denominación “Eloy Alfaro”, como homenaje al
-                        personaje histórico ecuatoriano relacionado con la
-                        educación laica del país.
-                    </p>
-
-                    <p>
-                        Desde entonces, el nombre Eloy Alfaro forma parte de
-                        la historia educativa de Bahía de Caráquez y de las
-                        generaciones de estudiantes que han pasado por la
-                        institución.
-                    </p>
-
-                </div>
-
-            </div>
-
+    <section class="iv-section iv-principles" id="principios">
+      <div class="container">
+        <div class="iv-heading"><div><span class="iv-kicker">02 · Bases de nuestra identidad</span><h2>Principios que orientan <em>cada aprendizaje.</em></h2></div><p>Una educación que reconoce la dignidad de las personas y promueve oportunidades para todos.</p></div>
+        <div class="iv-three">
+          <article><span class="iv-symbol">✦</span><h3>Acceso universal</h3><p>Educación de calidad, inclusiva y equitativa, con oportunidades para aprender y completar cada etapa.</p></article>
+          <article><span class="iv-symbol">◇</span><h3>No discriminación</h3><p>Respeto a los derechos y la dignidad de todas las personas, sin exclusión ni trato desigual.</p></article>
+          <article><span class="iv-symbol">↗</span><h3>Igualdad de oportunidades</h3><p>Entornos accesibles que consideran las distintas necesidades, capacidades y características.</p></article>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- MISIÓN -->
-    <section class="py-5 institution-mission">
-
-        <div class="container">
-
-            <div class="row g-4 justify-content-center">
-
-                <div class="col-lg-10">
-
-                    <div class="card institution-mission-card border-0">
-
-                        <div class="card-body p-4 p-md-5">
-
-                            <h2 class="fw-bold mb-4">
-                                Misión
-                            </h2>
-
-                            <p>
-                                La Unidad Educativa “Eloy Alfaro” orienta su
-                                labor educativa hacia una formación que
-                                considera aspectos morales, cívicos,
-                                históricos y sociales. Su propuesta se
-                                relaciona con principios como la democracia,
-                                la paz, la justicia, la interculturalidad y
-                                el respeto de los derechos humanos.
-                            </p>
-
-                            <p>
-                                Además, busca formar jóvenes con una
-                                orientación humanista, científica y
-                                tecnológica, brindándoles conocimientos que
-                                puedan servir tanto para su desarrollo
-                                personal y profesional como para continuar
-                                posteriormente con su formación académica.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+    <section class="iv-commitments">
+      <div class="container iv-commit-grid">
+        <div class="iv-commit-intro"><span class="iv-kicker">03 · Nuestros compromisos</span><h2>Así convivimos, <em>así aprendemos.</em></h2><p>Acuerdos que nos ayudan a aprender en un ambiente respetuoso, participativo e inclusivo.</p><img src="img/fachada-institucion.webp" alt="Instalaciones de la institución" loading="lazy"></div>
+        <div class="iv-commit-list">
+          <article><b>01</b><div><h3>Convivencia y buen trato</h3><p>Construimos relaciones basadas en el respeto, el diálogo, los acuerdos y una cultura de paz.</p></div></article>
+          <article><b>02</b><div><h3>Aprendizaje activo</h3><p>Aprendemos participando, explorando y haciendo; el docente guía y acompaña cada proceso.</p></div></article>
+          <article><b>03</b><div><h3>Alianza familia y escuela</h3><p>Familias y escuela acompañamos el aprendizaje y aportamos a la mejora de nuestra institución.</p></div></article>
+          <article><b>04</b><div><h3>Derechos con responsabilidad</h3><p>Respetamos los derechos de cada estudiante y asumimos nuestros deberes con responsabilidad.</p></div></article>
+          <article><b>05</b><div><h3>Participación e inclusión</h3><p>Escuchamos las ideas del estudiantado y promovemos la participación en actividades sociales, culturales y deportivas.</p></div></article>
+          <article><b>06</b><div><h3>Respeto a la diversidad</h3><p>Reconocemos nuestras diferencias y trabajamos contra toda forma de discriminación.</p></div></article>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- NIVELES EDUCATIVOS -->
-    <section class="py-5 institution-levels">
-
-        <div class="container">
-
-            <h2 class="text-center fw-bold mb-5">
-                Niveles educativos
-            </h2>
-
-            <div class="row g-4">
-
-                <!-- INICIAL -->
-                <div class="col-md-4">
-
-                    <div class="card h-100 shadow-sm">
-
-                        <div class="card-body text-center p-4">
-
-                            <h3 class="h4 fw-bold">
-                                Educación Inicial
-                            </h3>
-
-                            <p class="mt-3">
-                                Etapa destinada a los primeros años de
-                                formación educativa, donde se desarrollan
-                                capacidades básicas mediante experiencias de
-                                aprendizaje adecuadas para la edad.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- EGB -->
-                <div class="col-md-4">
-
-                    <div class="card h-100 shadow-sm">
-
-                        <div class="card-body text-center p-4">
-
-                            <h3 class="h4 fw-bold">
-                                Educación General Básica
-                            </h3>
-
-                            <p class="mt-3">
-                                Nivel en el que los estudiantes fortalecen
-                                conocimientos, habilidades y valores que
-                                forman parte de su educación integral.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- BACHILLERATO -->
-                <div class="col-md-4">
-
-                    <div class="card h-100 shadow-sm">
-
-                        <div class="card-body text-center p-4">
-
-                            <h3 class="h4 fw-bold">
-                                Bachillerato
-                            </h3>
-
-                            <p class="mt-3">
-                                Etapa de formación que prepara a los
-                                estudiantes para continuar estudios
-                                superiores y desarrollar competencias útiles
-                                para su futuro académico y profesional.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+    <section class="iv-section iv-values" id="valores">
+      <div class="container">
+        <div class="iv-heading"><div><span class="iv-kicker">04 · Lo que nos guía</span><h2>Valores que ponemos <em>en acción.</em></h2></div><p>Se expresan en nuestras decisiones, en el trato cotidiano y en el cuidado de nuestra comunidad.</p></div>
+        <div class="iv-values-grid">
+          <article><span>✦</span><h3>Respeto</h3><p>Nos tratamos con dignidad, cortesía y consideración en cada espacio del plantel.</p></article>
+          <article><span>✓</span><h3>Responsabilidad</h3><p>Cumplimos los acuerdos y respondemos por nuestras decisiones y compromisos.</p></article>
+          <article><span>♡</span><h3>Solidaridad</h3><p>Acompañamos a quien necesita apoyo y compartimos con generosidad.</p></article>
+          <article><span>◇</span><h3>Honestidad</h3><p>Actuamos con verdad y transparencia, y cuidamos lo que pertenece a todos.</p></article>
+          <article><span>✿</span><h3>Conciencia ecológica</h3><p>Protegemos los espacios del plantel y cuidamos la naturaleza.</p></article>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- ÁREA TÉCNICA -->
-    <section class="py-5 institution-technology">
-
-        <div class="container">
-
-            <div class="row align-items-center g-5">
-
-                <div class="col-lg-6">
-
-                    <h2 class="fw-bold mb-4">
-                        Área Técnica TICs e Informática
-                    </h2>
-
-                    <p>
-                        Dentro de la formación técnica se desarrollan
-                        conocimientos relacionados con el área de
-                        informática y las tecnologías de la información y
-                        comunicación.
-                    </p>
-
-                    <p>
-                        Esta formación permite que los estudiantes
-                        desarrollen habilidades para trabajar con
-                        herramientas tecnológicas, programas, sistemas,
-                        redes y diferentes recursos utilizados en el ámbito
-                        informático.
-                    </p>
-
-                    <p>
-                        El presente proyecto se relaciona directamente con
-                        esta área, ya que aplica conocimientos de diseño y
-                        desarrollo web mediante HTML, CSS, JavaScript y
-                        Bootstrap.
-                    </p>
-
-                </div>
-
-                <div class="col-lg-6">
-
-                    <div class="card institution-tech-card">
-
-                        <div class="card-body p-4 p-lg-5">
-
-                            <h3 class="h4 fw-bold mb-3">
-                                Formación tecnológica
-                            </h3>
-
-                            <p>
-                                El uso de la tecnología dentro de la
-                                formación técnica permite que los estudiantes
-                                lleven los conocimientos aprendidos en clase
-                                a proyectos prácticos.
-                            </p>
-
-                            <div class="d-flex flex-wrap gap-2 mt-4">
-
-                                <span class="badge bg-dark p-2">
-                                    Diseño Web
-                                </span>
-
-                                <span class="badge bg-dark p-2">
-                                    HTML
-                                </span>
-
-                                <span class="badge bg-dark p-2">
-                                    CSS
-                                </span>
-
-                                <span class="badge bg-dark p-2">
-                                    JavaScript
-                                </span>
-
-                                <span class="badge bg-dark p-2">
-                                    Bootstrap
-                                </span>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+    <section class="iv-history" id="historia">
+      <div class="container">
+        <div class="iv-heading"><div><span class="iv-kicker iv-kicker-light">05 · Reseña histórica</span><h2>Una historia que sigue <em>creciendo.</em></h2></div><p>Hitos del recorrido de la Unidad Educativa Eloy Alfaro en Bahía de Caráquez.</p></div>
+        <div class="iv-timeline">
+          <article><b>1886</b><div><h3>Un lugar para educar</h3><p>Se concede el terreno para el proyecto escolar.</p></div></article>
+          <article><b>1887</b><div><h3>Liceo Mercantil</h3><p>Comienza el camino educativo del plantel.</p></div></article>
+          <article><b>1911</b><div><h3>Colegio Nacional</h3><p>El establecimiento alcanza la categoría de colegio de segunda enseñanza.</p></div></article>
+          <article><b>1937</b><div><h3>Eloy Alfaro</h3><p>Se establece el nombre que identifica a la institución.</p></div></article>
+          <article><b>2003–2009</b><div><h3>Nueva infraestructura</h3><p>Se gestiona y construye un nuevo edificio.</p></div></article>
         </div>
-
+        <figure class="iv-history-photo"><img src="img/alfaro-conecta.webp" alt="Comunidad educativa de la Unidad Educativa Eloy Alfaro" loading="lazy"><figcaption>La historia continúa en cada generación alfarina.</figcaption></figure>
+      </div>
     </section>
 
-
-    <!-- CARACTERÍSTICAS -->
-    <section class="py-5 institution-features">
-
-        <div class="container">
-
-            <h2 class="text-center fw-bold mb-5">
-                Características de la institución
-            </h2>
-
-            <div class="row g-4">
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card h-100 text-center shadow-sm">
-
-                        <div class="card-body p-4">
-
-                            <h3 class="h5 fw-bold">
-                                Educación
-                            </h3>
-
-                            <p class="mb-0">
-                                Formación educativa desde el nivel Inicial
-                                hasta Bachillerato.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card h-100 text-center shadow-sm">
-
-                        <div class="card-body p-4">
-
-                            <h3 class="h5 fw-bold">
-                                Formación integral
-                            </h3>
-
-                            <p class="mb-0">
-                                Desarrollo de conocimientos, valores y
-                                capacidades para los estudiantes.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card h-100 text-center shadow-sm">
-
-                        <div class="card-body p-4">
-
-                            <h3 class="h5 fw-bold">
-                                Tecnología
-                            </h3>
-
-                            <p class="mb-0">
-                                Incorporación de conocimientos tecnológicos
-                                dentro de la formación de los estudiantes.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6 col-lg-3">
-
-                    <div class="card h-100 text-center shadow-sm">
-
-                        <div class="card-body p-4">
-
-                            <h3 class="h5 fw-bold">
-                                Comunidad
-                            </h3>
-
-                            <p class="mb-0">
-                                Institución vinculada con la comunidad
-                                educativa de Bahía de Caráquez.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <section class="iv-location">
+      <div class="container"><div><span class="iv-kicker">Nuestra comunidad</span><h2>Un espacio para aprender y <em>construir futuro.</em></h2><p>Unidad Educativa Fiscal Eloy Alfaro · Calle Salinas y Checa · Bahía de Caráquez, Manabí.</p></div><a href="contacto.html">Conoce cómo contactarnos <span>↗</span></a></div>
     </section>
+  </main>
 
-
-    <!-- UBICACIÓN -->
-    <section class="py-5 institution-location">
-
-        <div class="container">
-
-            <div class="text-center">
-
-                <h2 class="fw-bold mb-3">
-                    Ubicación
-                </h2>
-
-                <p class="mb-1">
-                    <strong>Bahía de Caráquez</strong>
-                </p>
-
-                <p class="mb-1">
-                    Cantón Sucre, provincia de Manabí
-                </p>
-
-                <p class="text-muted">
-                    Ecuador
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- FOOTER -->
-    <footer class="bg-dark text-white py-4">
-
-        <div class="container">
-
-            <div class="row align-items-center">
-
-                <div class="col-md-6">
-
-                    <h5 class="mb-1">
-                        U.E.F. “Eloy Alfaro”
-                    </h5>
-
-                    <p class="mb-0">
-                        Bahía de Caráquez - Manabí
-                    </p>
-
-                </div>
-
-                <div class="col-md-6 text-md-end mt-3 mt-md-0">
-
-                    <p class="mb-0">
-                        Proyecto de Diseño Web
-                    </p>
-
-                    <small>
-                        2026 - 2027
-                    </small>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </footer>
-
-
-    <!-- JavaScript -->
-    <script src="js/app.js"></script>
-
-
-<a class="back-to-top-link" href="#top" aria-label="Volver al inicio de la página">↑ <span>Volver arriba</span></a>
+  <footer class="bg-dark text-white py-4"><div class="container"><div class="row align-items-center"><div class="col-md-6"><h5 class="mb-1">U.E.F. “Eloy Alfaro”</h5><p class="mb-0">Bahía de Caráquez - Manabí</p></div><div class="col-md-6 text-md-end mt-3 mt-md-0"><p class="mb-0">Proyecto de Diseño Web</p><small>2026 - 2027</small></div></div></div></footer>
+  <a class="back-to-top-link" href="#top" aria-label="Volver al inicio de la página">↑ <span>Volver arriba</span></a>
+  <script src="js/app.js"></script>
 </body>
 </html>
