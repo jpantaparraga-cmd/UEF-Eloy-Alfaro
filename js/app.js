@@ -29,13 +29,49 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const form = document.getElementById("contactForm");
   if (form) {
-    form.addEventListener("submit", function (event) {
+    form.addEventListener("submit", async function (event) {
       event.preventDefault();
+
       const msg = document.getElementById("msg");
+      const submitButton = form.querySelector('button[type="submit"]');
+      const payload = {
+        nombre: document.getElementById("nombre").value.trim(),
+        correo: document.getElementById("correo").value.trim(),
+        asunto: document.getElementById("asunto").value.trim(),
+        mensaje: document.getElementById("mensaje").value.trim()
+      };
+
       if (msg) {
-        msg.textContent = "Mensaje registrado como demostración. En una versión con servidor se enviaría al correo institucional.";
+        msg.textContent = "Enviando mensaje...";
+        msg.className = "mt-3 text-secondary";
       }
-      form.reset();
+      if (submitButton) submitButton.disabled = true;
+
+      try {
+        const response = await fetch("https://contactos-eloy-alfaro.jpantaparraga.workers.dev/", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+
+        const result = await response.json();
+        if (!response.ok || !result.success) {
+          throw new Error(result.message || "No se pudo enviar el mensaje.");
+        }
+
+        if (msg) {
+          msg.textContent = "¡Mensaje enviado correctamente! La institución lo recibirá por Telegram.";
+          msg.className = "mt-3 text-success fw-bold";
+        }
+        form.reset();
+      } catch (error) {
+        if (msg) {
+          msg.textContent = "No se pudo enviar el mensaje. Inténtalo nuevamente más tarde.";
+          msg.className = "mt-3 text-danger fw-bold";
+        }
+      } finally {
+        if (submitButton) submitButton.disabled = false;
+      }
     });
   }
 
