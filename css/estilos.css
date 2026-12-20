@@ -544,3 +544,22 @@ main,.section{background:transparent}
 @media(max-width:900px){.events-showcase-inner{grid-template-columns:1fr;gap:32px}.events-cover{height:350px;max-width:700px}.event-spotlight{grid-template-columns:1fr}.spotlight-photo{min-height:300px}.events-mini-grid{grid-template-columns:1fr}.event-mosaic-grid{grid-template-columns:1fr 1fr;grid-template-rows:250px 250px}.event-mosaic-grid .mosaic-main{grid-column:span 2}.events-invitation .container{display:block}.events-invitation-links{margin-top:23px}}
 @media(max-width:620px){.events-showcase{padding:55px 0 62px}.events-cover{height:270px;border-radius:20px 20px 55px 20px}.events-title-row{display:block}.events-title-row>p{margin-top:12px}.spotlight-photo{min-height:230px}.spotlight-copy{padding:28px 24px}.event-mini{grid-template-columns:1fr}.event-mini-image{min-height:210px}.event-mini-copy{padding:21px}.event-mosaic-grid{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(3,245px)}.event-mosaic-grid .mosaic-main{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){.event-mini,.event-mosaic-grid img{transition:none}}
+
+/* Enlace de regreso al inicio al final de cada página */
+html{scroll-behavior:smooth}
+.back-to-top-link{
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  width:max-content;max-width:calc(100% - 32px);margin:28px auto 34px;
+  padding:12px 22px;border:1px solid #d7a83c;border-radius:30px;
+  background:#153b2b;color:#f5d77f;text-decoration:none;
+  font-size:.9rem;font-weight:850;letter-spacing:.01em;
+  box-shadow:0 8px 22px rgba(21,59,43,.12);
+  transition:transform .22s ease,background .22s ease,box-shadow .22s ease;
+}
+.back-to-top-link:hover,.back-to-top-link:focus-visible{
+  color:#153b2b;background:#e4b747;transform:translateY(-3px);
+  box-shadow:0 12px 26px rgba(21,59,43,.18);
+}
+.back-to-top-link:focus-visible{outline:3px solid #153b2b;outline-offset:4px}
+.back-to-top-link:first-letter{font-size:1.15rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.back-to-top-link{transition:none}}
