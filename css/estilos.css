@@ -771,3 +771,10 @@ html{scroll-behavior:smooth}
 .institution-v2 .iv-timeline h3{color:#fff!important}
 .institution-v2 .iv-timeline p{color:#f3f7f3!important;opacity:1!important}
 @media(max-width:650px){.iv-user-gallery img{height:230px}}
+
+/* Separación entre los desplegables de Alfaro Conecta y Proyecto en Inicio */
+.feature-project .project-separator{
+  height:1px;
+  margin:24px 0;
+  background:linear-gradient(90deg,rgba(240,201,104,.55),rgba(255,255,255,.16),transparent);
+}
